@@ -85,4 +85,26 @@ public class OrderList {
         }
         System.out.println("-----");
     }
-}
+    // aktif siparisleri dizi olarak dondur
+
+    public Order[] getOrders() {
+        int count = 0;
+        Node current = head;
+        while (current != null) {
+            count++;
+            current = current.next;
+        }
+
+        Order[] result = new Order[count];
+        current = head;
+        int i = 0;
+        while (current != null) {
+            result[i] = current.data;
+            current = current.next;
+            i++;
+        }
+
+        return result;
+    }
+    }
+

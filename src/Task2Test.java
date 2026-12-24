@@ -19,14 +19,14 @@ public class Task2Test {
             System.out.println(first.toString());
         }
 
-// ilk istegi hazirlayip cikar
+// ilk isteği hazirlayıp çıkar..
         System.out.println("\nProcessing first request ");
         FoodRequest done = queue.dequeue();
         if (done != null) {
             System.out.println("Done : " + done.toString());
         }
 
-// son halini yazdir
+// son halini yazdır
         System.out.println("\nFinal Queue ");
         queue.printQueue();
         System.out.println("Remaining size " + queue.getSize());
